@@ -8,7 +8,7 @@ Elle est principalement basée sur un principe de soumission d'annonce rendue di
 
 ### Téléchargement du projet 
 
-Le projet est télachargeable à l'adresse suivante : https://github.com/Senthene/E-drive.
+Le projet est disponible à l'adresse suivante : https://github.com/Senthene/E-drive.
 
 ## Présentation de l'API REST du projet
 
