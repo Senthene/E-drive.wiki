@@ -16,9 +16,9 @@ Le projet est disponible à l'adresse suivante : https://github.com/Senthene/E-d
 
 Les différentes ressources que notre API met en place sont :
 
-* `MoniteurServices` correspondant à une réunion organisé 
-* `OffreServices` correspondant à un profil utilisateur
-* `UtilisateurResource`correspondant à un participant à une réunion
+* `MoniteurServices` correspondant à la gestion des moniteurs 
+* `OffreServices` correspondant à la gestion des offres (annonce)
+* `UtilisateurResource`correspondant à la gestion des utilisateur de la plateforme
 
 ### Adresses et verbes HTTP
 
