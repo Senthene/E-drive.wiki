@@ -22,5 +22,4 @@ Les différentes ressources que notre API met en place sont :
 
 ### Adresses et verbes HTTP
 
-CAPTURE TABLEAU EXCEL
 ![spec](http://img15.hostingpics.net/pics/644100Capturedecran20170123a165557.png)
